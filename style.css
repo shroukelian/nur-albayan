@@ -1808,3 +1808,238 @@ html, body {
     margin: 0;
     padding: 0;
 }
+
+/* JOIN SECTION */
+
+.join-section {
+    padding: 100px 20px;
+    background:
+        radial-gradient(circle, rgba(234, 203, 118, .10) 1.5px, transparent 1.5px),
+        linear-gradient(135deg, #071d3c, #102e55, #192c55);
+    background-size: 28px 28px, cover;
+    position: relative;
+    overflow: hidden;
+    direction: rtl;
+}
+
+.join-section::before,
+.join-section::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border: 1px solid rgba(234, 203, 118, .15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.join-section::before {
+    top: -180px;
+    right: -150px;
+}
+
+.join-section::after {
+    bottom: -200px;
+    left: -150px;
+}
+
+.join-container {
+    max-width: 1050px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+}
+
+.join-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.join-badge {
+    display: inline-block;
+    padding: 9px 25px;
+    background: rgba(76, 222, 189, .15);
+    color: #58e2c3;
+    border: 1px solid rgba(76, 222, 189, .2);
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.join-heading h2 {
+    color: white;
+    font-size: 38px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.join-heading h2 span {
+    color: #59dfc1;
+}
+
+.join-heading p {
+    color: #d5d4e8;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.join-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.join-card {
+    text-align: center;
+    padding: 45px 35px;
+    border-radius: 38px;
+    background: linear-gradient(
+        145deg,
+        rgba(255,255,255,.13),
+        rgba(255,255,255,.06)
+    );
+    border: 1px solid rgba(234, 203, 118, .35);
+    backdrop-filter: blur(10px);
+    transition: .5s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.join-card::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background: rgba(89, 223, 193, .08);
+    border-radius: 50%;
+    top: -80px;
+    left: -60px;
+    transition: .5s;
+}
+
+.join-card:hover {
+    transform: translateY(-12px);
+    border-color: #59dfc1;
+    box-shadow: 0 20px 45px rgba(0,0,0,.25);
+}
+
+.join-card:hover::before {
+    transform: scale(2);
+}
+
+.join-icon {
+    width: 115px;
+    height: 115px;
+    margin: 0 auto 22px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #39d7b3, #6ae8cc);
+    border: 10px solid rgba(255,255,255,.13);
+    font-size: 43px;
+    box-shadow: 0 0 25px rgba(89,223,193,.2);
+    transition: .4s;
+    position: relative;
+}
+
+.join-card:hover .join-icon {
+    transform: scale(1.1) rotate(-8deg);
+}
+
+.join-card h3 {
+    color: #62e5c7;
+    font-size: 27px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.join-card p {
+    color: #e0dcef;
+    font-size: 15px;
+    line-height: 2.2;
+    min-height: 75px;
+    margin-bottom: 25px;
+}
+
+.join-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-width: 185px;
+    padding: 17px 25px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #35d4ae, #6ce8cb);
+    color: #082d3d;
+    font-size: 15px;
+    font-weight: 900;
+    text-decoration: none;
+    box-shadow: 0 10px 25px rgba(53,212,174,.2);
+    transition: .4s;
+}
+
+.join-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(53,212,174,.35);
+}
+
+.join-btn span {
+    transition: .3s;
+}
+
+.join-btn:hover span {
+    transform: translateX(-5px);
+}
+
+.join-decoration {
+    position: absolute;
+    bottom: -70px;
+    right: 50%;
+    transform: translateX(50%);
+    color: rgba(234,203,118,.06);
+    font-size: 220px;
+    pointer-events: none;
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+    .join-section {
+        padding: 75px 18px;
+    }
+
+    .join-heading {
+        margin-bottom: 40px;
+    }
+
+    .join-heading h2 {
+        font-size: 27px;
+    }
+
+    .join-cards {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .join-card {
+        padding: 35px 22px;
+        border-radius: 25px;
+    }
+
+    .join-icon {
+        width: 100px;
+        height: 100px;
+        font-size: 37px;
+    }
+
+    .join-card h3 {
+        font-size: 23px;
+    }
+
+    .join-card p {
+        min-height: auto;
+        font-size: 13px;
+    }
+}
